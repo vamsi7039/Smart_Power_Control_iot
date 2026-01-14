@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component inherit-compiler-output="true" inheritJdk="true">
+	<exclude-output/>
+	<contentEntry url="file://$MODULE_DIR$"/>
+	<levels>
+		<level name="jars" value="project"/>
+		<level name="org.eclipse.paho.client.mqttv3_1.2.51" value="project"/>
+		<level name="commons-math3-3.5" value="project"/>
+	</levels>
+</component>
